@@ -1,0 +1,563 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>2026052408173237VL03</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202605240817324HTPA5</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Pioneras de la Ciencia </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Inmaculada Marín Martínez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Objeto Digital de Aprendizaje (ODA) e itinerario didáctico interactivo diseñado para el alumnado de 1º de Educación Secundaria Obligatoria (ESO) en la materia de Biología y Geología. El recurso desarrolla la Situación de Aprendizaje &quot;Pioneras de la Ciencia&quot;, cuyo centro de interés es la investigación, visibilización y puesta en valor del legado de las mujeres científicas en las ciencias naturales.
+
+El recurso ha sido estructurado bajo los principios del Diseño Universal para el Aprendizaje (DUA), incorporando múltiples formas de representación y andamiaje cognitivo para atender a la diversidad del aula. Integra de manera directa dimensiones competenciales clave de la Competencia Digital Docente (Nivel B2), tales como la protección de datos personales, la garantía de derechos digitales en menores, y estrategias avanzadas de curación y filtrado de contenidos (tanto para el perfil docente como para el discente). Las actividades planteadas fomentan el aprendizaje cooperativo a través de agrupamientos flexibles y el desarrollo de un producto final interactivo, cuya temporalización y criterios de evaluación quedan explícitamente organizados y relacionados en la Guía Didáctica integrada.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>public domain</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779603003464</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>544d0f86-0404-4ecc-9e66-7e7ad9dd72f8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio: Proyecto &quot;Pioneras de la Ciencia&quot;</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio: Proyecto &quot;Pioneras de la Ciencia&quot;</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Inicio: Proyecto &quot;Pioneras de la Ciencia&quot;</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>544d0f86-0404-4ecc-9e66-7e7ad9dd72f8</odePageId>
+      <odeBlockId>block-1779602276749-jtfic9dyt</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>544d0f86-0404-4ecc-9e66-7e7ad9dd72f8</odePageId>
+          <odeBlockId>block-1779602276749-jtfic9dyt</odeBlockId>
+          <odeIdeviceId>idevice-1779602276745-8180bwbdx</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><div style="background-color: #f4f7f6; padding: 25px; border-radius: 15px; border-left: 8px solid #1a73e8;">
+<h1 style="color: #1a73e8; margin-top: 0;">🔬 Proyecto: Pioneras de la Ciencia</h1>
+<p><strong>¡Bienvenido/a a tu próxima gran aventura científica!</strong></p>
+<p>En este proyecto para <strong>1º de ESO (Biología y Geología)</strong>, te convertirás en un/a periodista e investigador/a de la historia. ¿Sabías que muchos de los grandes descubrimientos de la ciencia fueron realizados por mujeres cuyas historias no siempre se cuentan? Tu misión será rescatar del olvido sus legados.</p>
+<div style="background-color: white; padding: 15px; border-radius: 10px; margin-top: 15px;">
+<h3>🎯 ¿Qué lograrás con este proyecto?</h3>
+<ul>
+<li>Aprender a investigar de forma segura y crítica en internet.</li>
+<li>Trabajar en equipo de manera flexible y colaborativa (¡atendiendo a los ritmos de todos!).</li>
+<li>Diseñar un producto digital impactante para concienciar al centro.</li>
+</ul>
+</div>
+</div></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779602460440-f0e3eqro0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779602460440-f0e3eqro0</odePageId>
+      <odeBlockId>block-1779602464561-cimdccfqu</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779602460440-f0e3eqro0</odePageId>
+          <odeBlockId>block-1779602464561-cimdccfqu</odeBlockId>
+          <odeIdeviceId>idevice-1779602464559-jynfa4a6b</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><div style="background-color: #fff3cd; padding: 20px; border-radius: 10px; border: 1px solid #ffeeba;">
+<h2 style="color: #856404; margin-top: 0;">📘 Guía Didáctica (Uso Exclusivo Docente)</h2>
+<p>Esta unidad está diseñada bajo los principios del <strong>DUA (Diseño Universal para el Aprendizaje)</strong>, ofreciendo múltiples formas de representación y agrupamientos flexibles para atender a la diversidad del aula y mitigar la brecha digital.</p>
+<table style="width: 100%; border-collapse: collapse; margin-top: 15px; background-color: white;">
+<thead>
+<tr style="background-color: #856404; color: white;">
+<th style="padding: 10px; border: 1px solid #dee2e6;">Fase / Tarea del Proyecto</th>
+<th style="padding: 10px; border: 1px solid #dee2e6;">Criterio de Evaluación Asociado (Biología y Geología 1º ESO / CD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 10px; border: 1px solid #dee2e6;">Fase 1: Búsqueda de información guiada.</td>
+<td style="padding: 10px; border: 1px solid #dee2e6;">Crit. BYG.1.2. Seleccionar, verificar y organizar información sobre temas científicos, utilizando herramientas digitales seguras.</td>
+</tr>
+<tr>
+<td style="padding: 10px; border: 1px solid #dee2e6;">Fase 2: Elaboración del producto digital cooperativo.</td>
+<td style="padding: 10px; border: 1px solid #dee2e6;">Crit. BYG.1.3. Trabajar de forma cooperativa, compartiendo recursos y comunicando resultados mediante formatos digitales.</td>
+</tr>
+</tbody>
+</table>
+</div></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779602517601-po0uhx0ds</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1.1: Tu Privacidad Primero</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1.1: Tu Privacidad Primero</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779602517601-po0uhx0ds</odePageId>
+      <odeBlockId>block-1779602525849-emc3nywqe</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779602517601-po0uhx0ds</odePageId>
+          <odeBlockId>block-1779602525849-emc3nywqe</odeBlockId>
+          <odeIdeviceId>idevice-1779602525847-8kt3vb2j1</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><div style="background-color: #e8f5e9; padding: 20px; border-radius: 10px; border-left: 8px solid #2ecc71;">
+<h2 style="color: #27ae60; margin-top: 0;">🛡️ Seguridad Digital: Protege tus Datos</h2>
+<p>Antes de empezar a navegar e investigar en la red, es vital que asegures tus derechos digitales y conozcas cómo proteger tu privacidad.</p>
+<div style="text-align: center; margin: 20px 0; background: white; padding: 20px; border-radius: 8px;">
+<p><strong>📥 Accede a la Guía de Privacidad Completa:</strong></p>
+<a href="ENCUENTRA_AQUÍ_EL_ENLACE_DE_TU_DRIVE" target="_blank" style="background-color: #27ae60; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold;" rel="noopener">Ver Infografía de Privacidad (PDF)</a></div>
+<p style="font-size: 10pt; color: #7f8c8d;">Recurso producido por: Inmaculada Marín Martínez. Licencia CC BY-NC-SA.</p>
+</div></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779602621850-91dyabf5u</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1.2: El reto final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1.2: El reto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779602621850-91dyabf5u</odePageId>
+      <odeBlockId>block-1779602623754-g3x1k04ih</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779602621850-91dyabf5u</odePageId>
+          <odeBlockId>block-1779602623754-g3x1k04ih</odeBlockId>
+          <odeIdeviceId>idevice-1779602623752-y4ziqivjo</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><div style="background-color: #ffffff; padding: 20px; border-radius: 10px; border: 2px dashed #1a73e8;">
+<h2 style="color: #1a73e8; margin-top: 0;">🎨 El Producto Final: Muro Digital de las Científicas</h2>
+<p>Para superar el reto, vuestro equipo de trabajo cooperativo deberá diseñar un <strong>Muro Interactivo (por ejemplo, en Padlet) o una Presentación Digital</strong> que resuma vuestra investigación.</p>
+<h3>📌 Elementos obligatorios del producto:</h3>
+<ul>
+<li>Biografía de la científica y contexto histórico.</li>
+<li>Su descubrimiento principal explicado de forma sencilla para 1º de ESO.</li>
+<li>Imágenes o vídeos asociados (respetando los derechos de autor y citando licencias).</li>
+</ul>
+</div></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779602668763-41wukvbb4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2: Espacio de Investigación (Curación de contenidos)</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2: Espacio de Investigación (Curación de contenidos)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779602668763-41wukvbb4</odePageId>
+      <odeBlockId>block-1779602681315-jp9u95av1</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779602668763-41wukvbb4</odePageId>
+          <odeBlockId>block-1779602681315-jp9u95av1</odeBlockId>
+          <odeIdeviceId>idevice-1779602681313-pkml98qji</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><div style="background-color: #f8f9fa; padding: 20px; border-radius: 10px;">
+<h2>🔍 Curación de Contenidos (Tarea 5.1)</h2>
+<p>Utilizad las herramientas preparadas estratégicamente para guiar la investigación sin perderos en la red:</p>
+<div style="margin-bottom: 20px; padding: 15px; background: white; border-radius: 8px; border-left: 5px solid #9b59b6;">
+<h3>👩‍🏫 Herramienta del Docente (Repositorio y Recursos Avanzados)</h3>
+<p>Espacio con recursos avanzados de investigación y andamiaje curricular.</p>
+<a href="ENLACE_A_TU_WAKELET_O_SYMBALOO_DOCENTE" target="_blank" style="color: #9b59b6; font-weight: bold;" rel="noopener">Acceder a la Curación Docente →</a></div>
+<div style="padding: 15px; background: white; border-radius: 8px; border-left: 5px solid #e67e22;">
+<h3>🎒 Herramienta del Alumnado (Fuentes Seguras y Adaptadas)</h3>
+<p>Buscadores seguros y artículos de divulgación científica adaptados a vuestro nivel.</p>
+<a href="ENLACE_A_TU_WAKELET_O_SYMBALOO_ALUMNADO" target="_blank" style="color: #e67e22; font-weight: bold;" rel="noopener">Acceder a la Curación Alumnado →</a></div>
+</div></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779602715442-w8gpalejm</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3: Ruta de Trabajo y Evaluación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3: Ruta de Trabajo y Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779602715442-w8gpalejm</odePageId>
+      <odeBlockId>block-1779602724875-7ztw7vovb</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779602715442-w8gpalejm</odePageId>
+          <odeBlockId>block-1779602724875-7ztw7vovb</odeBlockId>
+          <odeIdeviceId>idevice-1779602724873-ouc9rqgbi</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><div style="background-color: #ffffff; padding: 20px; border-radius: 10px;">
+<h2 style="color: #2c3e50;">⏳ 3.1. Nuestra Línea Temporal del Proyecto</h2>
+<p>Organiza tu tiempo siguiendo este calendario de actividades:</p>
+<div style="text-align: center; margin: 15px 0;"><a href="ENLACE_LINEA_TEMPORAL_TAREA_7.1" target="_blank" style="background-color: #34495e; color: white; padding: 10px 15px; text-decoration: none; border-radius: 5px;" rel="noopener">Ver Línea Temporal Interactiva 📅</a></div>
+<hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
+<h2 style="color: #2c3e50;">📊 3.2. ¿Cómo seremos evaluados?</h2>
+<p>La evaluación es transparente y continua. Utilizaremos el instrumento diseñado en la Tarea 8.1 (Rúbrica de producto cooperativo):</p>
+<a href="ENLACE_INSTRUMENTO_EVALUACION_TAREA_8.1" target="_blank" style="color: #2980b9; font-weight: bold;" rel="noopener">Consulta la Rúbrica de Evaluación del Proyecto Completa →</a></div></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779602769132-t3bopwvka</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos y Descarga</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos y Descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779602769132-t3bopwvka</odePageId>
+      <odeBlockId>block-1779602770883-2jlunchm5</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779602769132-t3bopwvka</odePageId>
+          <odeBlockId>block-1779602770883-2jlunchm5</odeBlockId>
+          <odeIdeviceId>idevice-1779602770881-7go9ki47q</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><div style="background-color: #34495e; color: white; padding: 25px; border-radius: 10px; text-align: center;">
+<h3>📝 Créditos del Recurso Educativo Abierto (REA)</h3>
+<p><strong>Autoría:</strong> Inmaculada Marín Martínez</p>
+<p><strong>Descripción:</strong> Objeto de aprendizaje interactivo diseñado con eXeLearning 3 para el desarrollo de la competencia digital y científica en 1º de ESO.</p>
+<p><strong>Licencia de Uso:</strong></p>
+<p>Este trabajo se publica bajo una licencia <strong style="color: #f1c40f;">Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)</strong>.</p>
+<div style="margin-top: 25px; background-color: #2c3e50; padding: 15px; border-radius: 8px; display: inline-block;">
+<p style="margin-top: 0;">💾 <strong>¿Quieres adaptar este proyecto?</strong></p>
+<p style="font-size: 10pt; margin-bottom: 10px;">Descarga el archivo fuente ejecutable (.elp) para modificarlo en eXeLearning 3:</p>
+<a href="ENLACE_DE_DESCARGA_DIRECTA_AL_ARCHIVO_ELP_EN_GITHUB" style="background-color: #e74c3c; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold;">Descargar Archivo Editable .elp</a></div>
+</div></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
